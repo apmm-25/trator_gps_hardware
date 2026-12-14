@@ -1,6 +1,6 @@
 {
   "board": {
-    "active_layer": 0,
+    "active_layer": 5,
     "active_layer_preset": "",
     "auto_track_width": true,
     "hidden_netclasses": [],
@@ -50,7 +50,7 @@
       "conflict_shadows",
       "shapes"
     ],
-    "visible_layers": "ffffffff_ffffffff_ffffdff5_ff7fffff",
+    "visible_layers": "ffffffff_ffffffff_ffffdff5_ffff55f4",
     "zone_display_mode": 0
   },
   "git": {
@@ -88,16 +88,16 @@
       9
     ],
     "col_widths": [
-      99,
-      92,
-      74,
-      63,
-      79,
-      86,
-      96,
-      69,
+      66,
       61,
-      61
+      49,
+      42,
+      53,
+      57,
+      64,
+      46,
+      41,
+      41
     ],
     "custom_group_rules": [],
     "expanded_rows": [],

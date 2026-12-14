@@ -620,6 +620,24 @@
           "label": "#",
           "name": "${ITEM_NUMBER}",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Device",
+          "name": "Sim.Device",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Params",
+          "name": "Sim.Params",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Pins",
+          "name": "Sim.Pins",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -673,6 +691,22 @@
     [
       "4bfccf52-f582-4347-bf09-a2b98786ee97",
       "Root"
+    ],
+    [
+      "9f253ce1-fea1-478f-836d-83170d6db96a",
+      "Planting Actuation"
+    ],
+    [
+      "6cbe9a8c-3c57-4f9c-b8aa-12783e432163",
+      "uC"
+    ],
+    [
+      "b1211eb3-186a-4d17-afa3-ac647f0d2bf7",
+      "Power Stage"
+    ],
+    [
+      "289ccd54-846d-4fa6-8dd5-4a282229958a",
+      "Connectors"
     ]
   ],
   "text_variables": {}

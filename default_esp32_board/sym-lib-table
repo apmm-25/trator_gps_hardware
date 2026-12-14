@@ -5,4 +5,5 @@
   (lib (name "SB340")(type "KiCad")(uri "${KIPRJMOD}/lib/schematic_symbols/SB340.kicad_sym")(options "")(descr ""))
   (lib (name "esp32_30pin")(type "KiCad")(uri "${KIPRJMOD}/lib/schematic_symbols/esp32_30pin.kicad_sym")(options "")(descr ""))
   (lib (name "PA4340_562NLT")(type "KiCad")(uri "${KIPRJMOD}/lib/schematic_symbols/PA4340_562NLT.kicad_sym")(options "")(descr ""))
+  (lib (name "P6KE27A-E3_54")(type "KiCad")(uri "${KIPRJMOD}/lib/schematic_symbols/P6KE27A-E3_54.kicad_sym")(options "")(descr ""))
 )
